@@ -345,3 +345,110 @@ body :where(.muted,.intro p,.section-head p,.week-hours span,.stat-grid span,.en
 .avatar.tone-6,.chat-contact-avatar.tone-6{background:rgba(179,109,140,.2);color:#9b5876}
 .avatar.tone-7,.chat-contact-avatar.tone-7{background:rgba(117,134,154,.2);color:#596d84}
 .login-card form{display:grid;gap:10px}.login-card form .login-label{margin-top:5px}
+
+
+/* NYC after-dark glass theme */
+:root{
+  color:#e8edf5;
+  background:#08111f;
+  color-scheme:dark;
+}
+html{background:#08111f}
+body{
+  color:#e8edf5;
+  background-color:#08111f;
+  background-image:
+    linear-gradient(180deg,rgba(5,11,21,.42),rgba(5,11,21,.72)),
+    url('https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=2400&q=88');
+  background-size:cover;
+  background-position:center 48%;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+body:before{content:'';position:fixed;inset:0;pointer-events:none;background:linear-gradient(135deg,rgba(6,14,28,.26),rgba(8,19,35,.10) 48%,rgba(2,8,18,.42));z-index:0}
+.page{z-index:1}
+.brand h1,.section-head h3,.panel-title h3,.stat-head strong,
+.week-hours strong,.entry-topic,.day-heading strong,.settings summary,
+.empty-state strong,.setup-card h1{color:#f0f4fa}
+.eyebrow{color:#b8c5d8}
+.intro p,.section-head p,.muted,.week-hours span,.stat-grid span,
+.stat-grid svg,.entry-notes,.day-heading span,.settings-content,
+footer,.empty-state{color:#c0cada}
+.intro h2 em{background:linear-gradient(100deg,#67c7e8 0%,#82aef8 55%,#e2b66d 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand-mark,.intro-icon{background:rgba(12,27,47,.46);border-color:rgba(176,207,239,.22);color:#79c8e8}
+.live-pill,.chart-tag,.ghost-btn,.icon-btn,.lock-btn{
+  color:#e5edf8;background:rgba(12,27,47,.48);border-color:rgba(178,207,238,.24);
+  backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);
+}
+.live-pill span{background:#65c6e8}
+.stat-card,.panel,.day-group,.settings,.setup-card,.chat-contact{
+  color:#e8edf5;
+  background:rgba(9,22,40,.48);
+  border:1px solid rgba(175,207,239,.22);
+  box-shadow:0 16px 42px rgba(0,0,0,.28),inset 0 1px rgba(226,240,255,.12);
+  backdrop-filter:blur(22px) saturate(145%);
+  -webkit-backdrop-filter:blur(22px) saturate(145%);
+}
+.day-heading{color:#dce7f5;background:rgba(19,39,64,.48);border-color:rgba(175,207,239,.14)}
+.day-heading strong,.day-heading svg{color:#8dd6f0}
+.stat-grid{border-color:rgba(203,221,244,.16)}
+.avatar.samarth,.avatar.tone-0,.chat-contact-avatar.tone-0{background:rgba(85,177,204,.24);color:#a5e8f7}
+.avatar.ankita,.avatar.tone-1,.chat-contact-avatar.tone-1{background:rgba(126,157,218,.25);color:#c4d7ff}
+.stat-head .avatar.samarth + strong,.stat-head .avatar.ankita + strong{color:#eaf2ff}
+.recharts-legend-item:nth-child(1) .recharts-legend-item-text,
+.recharts-legend-item:nth-child(2) .recharts-legend-item-text{color:#dce8f8!important}
+.field-label,.field label{color:#d5e1f0}
+.field input,.field select,.field textarea,.language-select select,.chat-input{
+  color:#edf4ff;background:rgba(5,15,29,.56);border-color:rgba(176,207,239,.25);color-scheme:dark;
+}
+.field input::placeholder,.field textarea::placeholder,.chat-input::placeholder{color:#91a4bc}
+.field input:focus,.field select:focus,.field textarea:focus,.chat-input:focus{border-color:#75cbe8;box-shadow:0 0 0 3px rgba(87,190,224,.16)}
+.person-switch button,.slot,.hours-summary,.chat-contact{
+  color:#e3edf9;background:rgba(15,34,57,.52);border-color:rgba(176,207,239,.22);
+}
+.person-switch button.selected,.slot.active{
+  color:#eaf8ff;background:rgba(72,166,197,.22);border-color:rgba(111,211,239,.68);
+  box-shadow:inset 0 0 0 1px rgba(111,211,239,.22);
+}
+.slot small,.slot.active small{color:#bdccdf}
+.slot:hover,.ghost-btn:hover,.icon-btn:hover,.chat-contact:hover{background:rgba(34,69,101,.62);border-color:rgba(117,203,232,.5)}
+.primary-btn,.login-submit{
+  color:#061421;background:linear-gradient(105deg,#73d2e9,#8caef2);
+  box-shadow:0 8px 24px rgba(64,169,209,.24);
+}
+.primary-btn:hover,.login-submit:hover{background:linear-gradient(105deg,#9ae5f3,#a9c3ff)}
+.name-pills span,.entry-slots span{color:#c7edfa;background:rgba(69,157,190,.16);border-color:rgba(112,204,231,.22)}
+.entry-hours{color:#8dd6f0}
+.entry-slots span{color:#c7edfa}
+.login-screen{
+  background:
+    linear-gradient(180deg,rgba(3,10,20,.42),rgba(3,10,20,.72)),
+    url('https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=2400&q=88') center/cover no-repeat fixed;
+}
+.login-screen::before{background:linear-gradient(135deg,rgba(4,12,23,.2),rgba(8,23,42,.28))}
+.login-topbar{color:#eaf2fc;background:rgba(8,20,37,.38);border-color:rgba(190,218,245,.2)}
+.login-card{
+  color:#edf4ff;background:rgba(7,19,35,.58);border-color:rgba(190,218,245,.28);
+  box-shadow:0 24px 80px rgba(0,0,0,.42),inset 0 1px rgba(230,243,255,.14);
+  backdrop-filter:blur(24px) saturate(145%);-webkit-backdrop-filter:blur(24px) saturate(145%);
+}
+.login-heading h1{color:#f1f6ff}
+.login-heading p,.login-footnote{color:#b9c8dc}
+.login-brand-mark,.login-profile button,.login-label,.auth-mode-btn{color:#85d7ef}
+.login-profile{background:rgba(25,48,74,.48);border-color:rgba(190,218,245,.2)}
+.login-input-wrap{color:#9edff2;background:rgba(3,13,26,.48);border-color:rgba(190,218,245,.25)}
+.login-input-wrap input{color:#f1f7ff}
+.login-input-wrap input::placeholder{color:#91a5bd}
+.login-options{color:#c6d3e4}
+.login-private{color:#9bd9ed}
+.login-avatar.samarth{background:#398fae;color:white}
+.login-avatar.ankita{background:#667fba;color:white}
+.chat-contact-details small,.chat-contact-arrow{color:#b9c9dd}
+.chat-message-meta,.chat-send-row>span,.language-select{color:#c1cfe0}
+.chat-composer{border-color:rgba(190,218,245,.18)}
+.chat-message{background:rgba(11,27,47,.62);border-color:rgba(190,218,245,.18)}
+.chat-message-body{color:#e6eef9}
+@media(max-width:760px){
+ body{background-attachment:scroll;background-position:center top}
+ .login-screen{background-attachment:scroll}
+}
