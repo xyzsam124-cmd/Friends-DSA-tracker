@@ -20,7 +20,7 @@ create policy "Members can view all study logs" on public.study_logs for select 
 drop policy if exists "Members insert own logs" on public.study_logs;
 create policy "Members insert own logs" on public.study_logs for insert to authenticated with check(auth.uid()=user_id and person=(select username from public.profiles where id=auth.uid()));
 drop policy if exists "Members update own logs" on public.study_logs;
-create policy "Members update own logs" on public.study_logs for update to authenticated using(auth.uid()=user_id) with check(auth.uid()=user_id);
+create policy "Members update own logs" on public.study_logs for update to authenticated using(auth.uid()=user_id) with check(auth.uid()=user_id and person=(select username from public.profiles where id=auth.uid()));
 drop policy if exists "Members delete own logs" on public.study_logs;
 create policy "Members delete own logs" on public.study_logs for delete to authenticated using(auth.uid()=user_id);
 
